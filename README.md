@@ -156,4 +156,4 @@ These notebooks are structured as a progression:
 
 **Garry Singh** — Principal AI & Data Engineer · MSc Oxford
 
-[Portfolio](https://garrysingh.dev) · [LinkedIn](https://linkedin.com/in/singhgarry) · [Book a Consultation](https://calendly.com/garry-singh2902)
+[Portfolio](https://codebygarrysingh.github.io/codebygarrysingh/)
